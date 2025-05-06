@@ -80,3 +80,68 @@ Further research, particularly clinical trials and longitudinal studies, is need
 * Wang, L.W., Tancredi, D.J. and Thomas, D.W. (2011) 'The prevalence of gastrointestinal problems in children across the United States with autism spectrum disorders from families with multiple affected members', Journal of Developmental & Behavioral Pediatrics, 32(5), pp. 351–360.
 
 * Zhou, L. and Foster, J.A. (2015) 'Psychobiotics and the gut–brain axis: in the pursuit of happiness', Neuropsychiatric Disease and Treatment, 11, pp. 715–723.
+
+# Stakeholder Interviews
+
+## Overview
+
+In order to inform the design of the proposed solution, interviews were conducted with key stakeholders. This included two carers of autistic children (with differing needs and circumstances) and one NHS dietitian specialising in paediatric gastrointestinal health. The following sections summarise the key insights and themes from these interviews.
+
+---
+
+## Carer A: Parent of a Non-Verbal Autistic Child
+
+### Insights and Analysis
+
+Sarah, mother of a non-verbal autistic child aged 7, faces profound challenges in identifying and recording gastrointestinal symptoms. Her child is unable to articulate pain or discomfort verbally, so Sarah must rely on behavioural indicators such as agitation and self-injurious behaviour. 
+
+Her current system of handwritten notes is difficult to maintain and often inconsistent. Sarah stressed the need for a digital system that allows for fast, intuitive recording of symptoms and behaviours. She identified specific needs, including:
+
+- Rapid data entry through an intuitive interface, especially during moments of distress.
+- Ability to record non-verbal indicators (e.g. self-injury, agitation).
+- Chronological organisation of data.
+- Easy sharing of structured reports with healthcare providers.
+
+Sarah's interview highlighted that existing apps do not cater well to non-verbal children or their carers.
+
+---
+
+## Carer B: Parent of a Verbally Communicative Autistic Child
+
+### Insights and Analysis
+
+James, father of a 10-year-old verbally communicative autistic child, shared that although his daughter can express pain verbally, linking GI symptoms to specific dietary triggers is difficult due to her highly selective diet. 
+
+He currently uses a spreadsheet to log food and symptoms, which he described as cumbersome and inadequate for identifying trends. James expressed that:
+
+- Pattern recognition and visualisation (charts/graphs) are essential.
+- Data should be exportable to share with medical professionals.
+- The solution should allow mixed-format logging (quantitative and qualitative).
+
+James confirmed the need for a system that balances structure with flexibility and includes strong data analysis capabilities.
+
+---
+
+## NHS Dietitian
+
+### Insights and Analysis
+
+An NHS dietitian (Dr. Emily Thompson, pseudonym) specialising in paediatric autism and GI issues highlighted the clinical difficulties posed by incomplete or inconsistent dietary and symptom records from carers.
+
+She confirmed that:
+
+- GI symptoms are common in autistic children and often complex to manage.
+- Consistent data logging improves clinical decision-making.
+- Current records from carers are often insufficiently detailed or organised.
+
+Dr. Thompson strongly supported the creation of a digital system capable of:
+
+- Structured food and symptom logging.
+- Inclusion of qualitative behavioural data.
+- Generating and exporting professional-standard reports.
+
+Her interview reinforced the medical need for better-integrated, carer-friendly tools.
+
+---
+
+# Existing Systems
