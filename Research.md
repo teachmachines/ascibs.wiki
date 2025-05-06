@@ -1,3 +1,34 @@
+# Literature Review
+## Introduction
+Autism Spectrum Disorder (ASD) is a neurodevelopmental condition characterised by difficulties in social interaction, communication, and sensory processing (Betancur, 2011). It is increasingly recognised that many autistic individuals also experience comorbid health challenges, with gastrointestinal (GI) disorders such as Irritable Bowel Syndrome (IBS) reported at a notably higher prevalence than in neurotypical populations (Wang, Tancredi and Thomas, 2011). This literature review explores the emerging research on the intersection between autism, IBS, and the microbiota–gut–brain axis.
+
+## Gastrointestinal Comorbidity in Autism
+The link between autism and gastrointestinal dysfunction has gained significant attention. Wang, Tancredi and Thomas (2011) demonstrated that autistic children, particularly those from multiplex families, exhibit higher rates of GI symptoms. These range from constipation and diarrhoea to bloating and abdominal pain, all of which may meet diagnostic criteria for IBS (Simrén et al., 2013).
+
+The consequences of these symptoms are not only physiological but behavioural. Carissimi, Laudadio and Palone (2019) suggested that GI distress may exacerbate behavioural difficulties in autistic children, potentially intensifying irritability, repetitive behaviours, and sleep problems. These findings support the inclusion of IBS and other GI disorders as an integral consideration in autism care.
+
+## The Gut–Brain Axis and Autism
+The gut–brain axis has emerged as a vital framework for understanding how GI issues may intersect with neurodevelopmental conditions. Cryan and Dinan (2012) proposed that gut microbiota communicate with the brain through immune, endocrine and neural pathways. Later work by Mayer et al. (2014) expanded this by proposing that gut dysbiosis (microbial imbalance) could influence neurodevelopmental trajectories, contributing to the behavioural phenotype of autism.
+
+A seminal study by Hsiao et al. (2013) demonstrated in a murine model that altering gut microbiota could reverse behavioural abnormalities associated with neurodevelopmental disorders. This aligns with Sharon et al. (2016), who argued for a bidirectional relationship between gut microbiota composition and brain function.
+
+Vuong and Hsiao (2017) offer one of the most comprehensive summaries to date, suggesting that autistic individuals often harbour altered gut microbiota, though causality remains unproven. They emphasise that gut-brain communication is complex and modulated by microbial metabolites, immune responses and vagal nerve signalling.
+
+## IBS, Autism and Microbiota: An Overlapping Pathophysiology
+The literature suggests strong overlaps between IBS pathophysiology and ASD-related GI symptoms. Mulak and Bonaz (2015) positioned IBS as a prototypical disorder of gut–brain interaction, driven by dysbiosis, altered gut permeability, and visceral hypersensitivity. Zhou and Foster (2015) extended this, coining the term "psychobiotics" to refer to probiotics and prebiotics which may positively influence brain function via the gut.
+
+This offers intriguing therapeutic potential for autism. Foster and McVey Neufeld (2013) argued that microbial manipulation may reduce anxiety-like behaviours. However, Krajmalnik-Brown et al. (2015) and Liu et al. (2019) caution that the gut microbiota in autism is highly heterogeneous. There remains uncertainty about whether microbial interventions could offer generalisable benefits for autistic populations.
+
+## Towards Integrated Care
+Recent studies have begun to bridge the gap between theoretical research and clinical practice. Almohmadi (2024) and Al-Beltagi (2024) advocate for nutritional interventions as part of holistic care for autistic individuals. However, they emphasise the importance of personalised approaches given dietary restrictions and sensory sensitivities common in this population.
+
+Similarly, Sharon et al. (2016) and Sampson and Mazmanian (2015) warn that the central nervous system should not be considered in isolation from the gut microbiome. Their work supports integrative models that recognise the body as a networked system.
+
+## Conclusion
+There is growing consensus that autistic individuals are disproportionately affected by GI disorders, particularly IBS. The gut–brain axis has become a critical theoretical model in explaining how gastrointestinal and neurobehavioural symptoms may interact. While evidence for causality remains emergent, the literature increasingly supports the development of integrated interventions that consider the microbiome, gut function, and neurodevelopmental needs simultaneously.
+
+Further research, particularly clinical trials and longitudinal studies, is needed to validate these pathways and guide evidence-based interventions. Nonetheless, the existing literature provides a robust rationale for developing tailored digital tools to support carers in monitoring diet, GI symptoms, and behaviours in autistic children.
+
 ## Bibliography
 
 * Almohmadi, N.H. (2024) 'Brain-gut-brain axis, nutrition, and autism spectrum disorders: a review', Translational Pediatrics, 13(9), pp. 1652–1665.
