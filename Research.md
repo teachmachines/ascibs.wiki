@@ -98,7 +98,7 @@ Her interview reinforced the medical need for better-integrated, carer-friendly 
 
 ## 1.1. Cara Care
 
-![](https://d33wubrfki0l68.cloudfront.net/69982384a84c15ee8ab01f709ed73fc156987772/9dc11/static/1178cc86f9c61b5b06221441834b9157/b9cd7/monthly_en.png)
+<img src="https://d33wubrfki0l68.cloudfront.net/69982384a84c15ee8ab01f709ed73fc156987772/9dc11/static/1178cc86f9c61b5b06221441834b9157/b9cd7/monthly_en.png" width="400"/>
 
 **Features**:
 
