@@ -174,6 +174,98 @@ Reference: [mySymptoms App](https://apps.apple.com/gb/app/mysymptoms-food-diary/
 
 Reference: [Monash FODMAP App](https://www.monashfodmap.com/ibs-central/i-have-ibs/get-the-app/)
 
+# Suitable Approaches to Computer-Based IBS Diet and Symptom Tracking
+
+## Overview of the Problem
+
+Effective management of Irritable Bowel Syndrome (IBS) in autistic children is heavily dependent on accurately identifying potential dietary triggers and patterns of symptom expression. As highlighted by both carers and clinicians interviewed in this study, manual approaches such as paper diaries are prone to incompleteness and inconsistency. Sarah, for example, described struggling to maintain her handwritten diary (Interview 1), while James found his spreadsheet "cumbersome" and "ineffective" for pattern recognition (Interview 2). Dr Emily Thompson, the NHS dietitian, further emphasised that poor quality carer data is a major barrier to clinical care (Interview 3).
+
+The need for structured, scalable and shareable records is therefore paramount. Furthermore, evidence from the literature suggests that symptom expression in autistic individuals may be linked to dietary patterns in complex ways (Vuong & Hsiao, 2017; Mayer et al., 2015), reinforcing the need for long-term, multi-variable data collection to support causal inference.
+
+Below, three technological approaches to solving this issue are evaluated.
+
+---
+
+## Approach 1: Web-Based Symptom and Food Logging Application (Cloud Hosted)
+
+### Description
+
+A responsive web-based application, accessible via desktop and mobile browsers, allowing carers to log food intake, symptoms and behavioural indicators in real time. Data is stored in the cloud and can be accessed across devices and exported for clinical review.
+
+### Advantages
+
+- **Accessibility**: Works across all devices, aligning with James' preference for mobile usability (Interview 2).
+- **Scalability**: Easily deployable to large populations and adaptable to multi-user environments.
+- **Data Analysis**: Supports advanced analysis such as timeline generation and pattern recognition, responding to Dr Thompson’s desire for visual trend analysis (Interview 3).
+- **Data Sharing**: Facilitates structured data exports, helping carers share complete records during clinical consultations (identified as essential in all interviews).
+- **Alignment with Existing Apps**: Reflects the successful models used in apps such as Cara Care and mySymptoms, but could be enhanced to better meet autism-specific needs.
+
+### Limitations
+
+- **Requires Internet Access**: Sarah raised concerns about accessibility during busy or stressful situations where mobile data may not be available (Interview 1).
+- **Privacy Considerations**: Requires careful design to ensure secure handling of sensitive health data.
+
+### Suitability
+This option appears highly suitable based on the stakeholder and literature evidence, though privacy and offline functionality would require careful design consideration.
+
+---
+
+## Approach 2: Dedicated Mobile App with Offline-First Design
+
+### Description
+
+A downloadable app available for Android and iOS with full offline functionality. Data syncs to the cloud when connected to Wi-Fi but allows carers to log entries without internet access.
+
+### Advantages
+
+- **Offline Capability**: Specifically addresses Sarah’s concerns about logging during meltdowns or other disruptive periods (Interview 1).
+- **Convenient Data Entry**: Customisable quick buttons or icon-based interfaces would be well suited to non-verbal children’s carers.
+- **Strong User Engagement**: Research shows that apps with local notifications and offline use see better adherence rates in health contexts (Al-Beltagi, 2024).
+
+### Limitations
+
+- **Higher Development Costs**: Requires platform-specific builds and ongoing support.
+- **Potential for Data Silos**: Without careful integration, it may be harder to share data with clinicians unless export functionality is well designed.
+
+### Suitability
+This approach has strong alignment with user needs for convenience and flexibility, and is highly desirable from a user experience perspective. However, it introduces technical complexity and may be less scalable than a purely web-based solution.
+
+---
+
+## Approach 3: Data Collection Platform with Backend Focus (Research-First Approach)
+
+### Description
+
+A backend platform with APIs and researcher access, designed primarily to aggregate anonymised data from carers for large-scale analysis. Carers interact via simple web or mobile forms; advanced interfaces are reserved for academic and clinical users.
+
+### Advantages
+
+- **Research-Driven**: Reflects the aims articulated in the literature to produce interoperable datasets for investigating gut-brain-autism links (Hsiao et al., 2013; Sharon et al., 2016).
+- **Low Barrier to Entry for Carers**: Basic logging forms reduce complexity for day-to-day users.
+- **Supports Advanced Analysis**: Enables integration with statistical and machine learning tools.
+
+### Limitations
+
+- **Reduced Personal Insight**: Lacks rich visual feedback for carers, a key desire expressed by James and Dr Thompson (Interviews 2 and 3).
+- **Limited Direct Clinical Utility**: May not meet carers' short-term needs to manage individual children's diets.
+
+### Suitability
+This option supports academic objectives well, but is misaligned with carer priorities identified in the research. It may be suitable as a secondary component but not as the primary solution.
+
+---
+
+## Conclusion
+
+All three approaches offer pathways to addressing the problem of IBS and diet tracking in autistic children. Based on research conducted in this project, including stakeholder interviews and existing literature, the strongest alignment with user needs is seen in Approaches 1 and 2:
+
+- **Web-Based App**: Best for clinical integration and wide accessibility.
+- **Offline-First Mobile App**: Best for real-world carer convenience and usability during acute scenarios.
+
+A hybrid solution may be optimal: combining a mobile-first experience for carers with cloud-based storage and data-sharing functionality for research and clinical use.
+
+---
+
+
 # **Appendix 1**: Bibliography
 
 * Almohmadi, N.H. (2024) 'Brain-gut-brain axis, nutrition, and autism spectrum disorders: a review', Translational Pediatrics, 13(9), pp. 1652–1665.
