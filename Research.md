@@ -1,4 +1,4 @@
-##Bibliography
+## Bibliography
 
 Almohmadi, N.H. (2024) 'Brain-gut-brain axis, nutrition, and autism spectrum disorders: a review', Translational Pediatrics, 13(9), pp. 1652–1665.
 
