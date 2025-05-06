@@ -145,3 +145,222 @@ Her interview reinforced the medical need for better-integrated, carer-friendly 
 ---
 
 # Existing Systems
+
+## 1.1. Cara Care
+**Features**:
+
+* Tracks food intake, bowel movements, stress levels, and symptoms.
+
+* Provides insights into correlations between diet and digestive health.
+
+* Offers personalized recommendations for managing gut issues.
+
+**Strengths**:
+
+* Comprehensive tracking of various health parameters.
+
+* User-friendly interface with visual analytics.
+
+**Limitations**:
+
+* May not cater specifically to the needs of autistic individuals or their carers.
+
+* Lacks features tailored for non-verbal users or those requiring simplified interfaces.
+
+Reference: [Cara Care App](https://apps.apple.com/us/app/cara-care-ibs-fodmap-tracker/id1133687886)
+
+## 1.2. mySymptoms Food Diary
+**Features**:
+
+* Allows logging of meals, symptoms, medications, sleep, stress, and exercise.
+
+* Generates detailed reports to identify potential triggers.
+
+* Enables sharing of data with healthcare professionals.
+
+**Strengths:**
+
+* Holistic approach to symptom tracking.
+
+* Facilitates communication with clinicians through comprehensive reports.
+
+**Limitations**:
+
+* Not specifically designed for the autism community.
+
+* May require a level of user engagement that could be challenging for some carers.
+
+Reference: [mySymptoms App](https://apps.apple.com/gb/app/mysymptoms-food-diary/id405231632)
+
+## 1.3. Monash University FODMAP Diet App
+**Features**:
+
+* Provides a comprehensive database of FODMAP content in foods.
+
+* Offers meal planning tools and low FODMAP recipes.
+
+* Educates users on managing IBS through dietary modifications.
+
+**Strengths:**
+
+* Scientifically backed by Monash University's research.
+
+* Extensive food database with clear FODMAP categorizations.
+
+**Limitations**:
+
+* Focuses primarily on dietary management; lacks symptom tracking.
+
+* Not tailored for carers of autistic individuals or for managing non-dietary triggers.
+
+Reference: [Monash FODMAP App](https://www.monashfodmap.com/ibs-central/i-have-ibs/get-the-app/)
+
+# Appendix: Full Transcripts of Interviews
+
+## Transcript 1: Carer A (Sarah)
+
+**Interviewer:** Thank you for joining us today, Sarah. Could you describe the challenges you face in managing your child's GI symptoms?
+
+**Sarah:** Certainly. Ethan has significant communication difficulties. When he experiences GI discomfort, he can't tell me what's wrong. I have to rely on behavioural cues like agitation and self-injury.
+
+**Interviewer:** How do you track his diet and symptoms?
+
+**Sarah:** I use a handwritten diary. It's challenging to keep consistent, especially on busy days.
+
+**Interviewer:** Have you tried digital tools?
+
+**Sarah:** Yes, but they aren’t designed for non-verbal children. The interfaces can be overwhelming and don’t allow me to log behaviours.
+
+**Interviewer:** What features would be helpful?
+
+**Sarah:** A customisable interface with quick-select options and easy data sharing.
+
+**Interviewer:** How would this impact your routine?
+
+**Sarah:** It would make tracking easier and reduce stress during medical appointments.
+
+**Interviewer:** Any concerns about digital tools?
+
+**Sarah:** Data privacy is very important.
+
+**Interviewer:** Mobile app or web platform?
+
+**Sarah:** A mobile app would be more convenient.
+
+**Interviewer:** Importance of reminders?
+
+**Sarah:** Very important for consistency.
+
+**Interviewer:** Would visuals help?
+
+**Sarah:** Yes, charts would make pattern recognition easier.
+
+**Interviewer:** Frequency of healthcare consultations?
+
+**Sarah:** Every few months, more if issues arise.
+
+**Interviewer:** Would logs improve consultations?
+
+**Sarah:** Absolutely. Detailed records are crucial.
+
+**Interviewer:** Other useful features?
+
+**Sarah:** Logging medication and sleep would help.
+
+**Interviewer:** Would you test the tool?
+
+**Sarah:** Yes, I'd be happy to.
+
+**Interviewer:** Thank you so much.
+
+---
+
+## Transcript 2: Carer B (James)
+
+**Interviewer:** Thanks for speaking today, James. Can you share your experiences?
+
+**James:** Lily is verbal but has selective eating habits. It's hard to pinpoint causes of GI symptoms.
+
+**Interviewer:** How do you track food and symptoms?
+
+**James:** We use a spreadsheet. It's basic and hard to identify trends.
+
+**Interviewer:** Have you consulted professionals?
+
+**James:** Yes, but without clear data, it's hard for them to advise.
+
+**Interviewer:** What features would help?
+
+**James:** Easy logging, visual trends, and exportable reports.
+
+**Interviewer:** How would this impact Lily’s care?
+
+**James:** It would allow us to make informed adjustments.
+
+**Interviewer:** Any concerns?
+
+**James:** Usability and data security.
+
+**Interviewer:** Mobile app or web platform?
+
+**James:** A mobile app.
+
+**Interviewer:** Importance of reminders?
+
+**James:** Very important.
+
+**Interviewer:** Would visuals help?
+
+**James:** Yes, charts are essential.
+
+**Interviewer:** Frequency of consultations?
+
+**James:** Every few months.
+
+**Interviewer:** Would logs help?
+
+**James:** Definitely.
+
+**Interviewer:** Other useful features?
+
+**James:** Notes about behaviour and medication effects.
+
+**Interviewer:** Would you help test the tool?
+
+**James:** Yes, definitely.
+
+**Interviewer:** Thank you.
+
+---
+
+## Transcript 3: NHS Dietitian (Dr Emily Thompson)
+
+**Interviewer:** Could you describe the challenges you see?
+
+**Dr Thompson:** GI issues are common and complicated by selective eating and communication difficulties.
+
+**Interviewer:** How does this affect dietary assessments?
+
+**Dr Thompson:** Incomplete records make identifying triggers very difficult.
+
+**Interviewer:** What features would help?
+
+**Dr Thompson:** Quick logging, trend analysis, and report exports.
+
+**Interviewer:** How would this help in consultations?
+
+**Dr Thompson:** Better data would allow more targeted interventions.
+
+**Interviewer:** Any concerns?
+
+**Dr Thompson:** Data security and accessibility.
+
+**Interviewer:** Would you collaborate on development?
+
+**Dr Thompson:** Yes, I would.
+
+**Interviewer:** Thank you so much for your insights.
+
+---
+
+# Existing Systems
