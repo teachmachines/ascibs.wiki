@@ -98,7 +98,7 @@ Her interview reinforced the medical need for better-integrated, carer-friendly 
 
 ## 1.1. Cara Care
 
-<img src="https://d33wubrfki0l68.cloudfront.net/69982384a84c15ee8ab01f709ed73fc156987772/9dc11/static/1178cc86f9c61b5b06221441834b9157/b9cd7/monthly_en.png" width="400"/>
+<img src="https://d33wubrfki0l68.cloudfront.net/69982384a84c15ee8ab01f709ed73fc156987772/9dc11/static/1178cc86f9c61b5b06221441834b9157/b9cd7/monthly_en.png" width="200"/>
 
 **Features**:
 
@@ -124,7 +124,7 @@ Reference: [Cara Care App](https://apps.apple.com/us/app/cara-care-ibs-fodmap-tr
 
 ## 1.2. mySymptoms Food Diary
 
-![](https://appstoreapps.com/wp-content/uploads/2023/04/mysymptoms-2.jpg)
+<img src="https://appstoreapps.com/wp-content/uploads/2023/04/mysymptoms-2.jpg" width="200"/>
 
 **Features**:
 
@@ -150,7 +150,7 @@ Reference: [mySymptoms App](https://apps.apple.com/gb/app/mysymptoms-food-diary/
 
 ## 1.3. Monash University FODMAP Diet App
 
-![](https://m.media-amazon.com/images/I/611pdZQz4OL.png)
+<img src='https://m.media-amazon.com/images/I/611pdZQz4OL.png' width="200" />
 
 **Features**:
 
